@@ -1,0 +1,32 @@
+{
+  "product": "KoCraft Panel",
+  "version": "1.1.1",
+  "patch_sha256": "a8788297e350504f83f8a81ac5ab911c823a622d066d3f883e26ceff12cc3b57",
+  "files": [
+    "app.py",
+    "templates/base.html",
+    "templates/index.html",
+    "templates/software.html",
+    "templates/network.html",
+    "requirements.txt",
+    "install.bat",
+    "start.bat",
+    "README-1.1.1-RU.md",
+    "VERSION"
+  ],
+  "release_notes": "Больше вариантов ядер, улучшенные сетевые проверки и диагностика KoCraftPlugin.",
+  "patch_chunks": [
+    "patch-01.b64",
+    "patch-02.b64",
+    "patch-03.b64",
+    "patch-04.b64",
+    "patch-05.b64",
+    "patch-06.b64",
+    "patch-07.b64",
+    "patch-08-a.b64",
+    "patch-08-b.b64",
+    "patch-08-c.b64",
+    "patch-09.b64",
+    "patch-10-11.b64"
+  ]
+}
